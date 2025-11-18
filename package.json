@@ -11,7 +11,7 @@
     "watch": "webpack --watch --config webpack.config.js"
   },
   "author": "Jamison Dance <jamison@kuali.co> (http://jamison.dance)",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "dependencies": {
     "axios": "0.8.0",
     "babel-core": "6.3.17",
