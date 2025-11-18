@@ -1,3 +1,4 @@
+/* Copyright © 2015-2025 Kuali, Inc. - All Rights Reserved */
 //! moment.js
 //! version : 2.10.6
 //! authors : Tim Wood, Iskren Chernev, Moment.js contributors

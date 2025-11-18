@@ -1,3 +1,4 @@
+/* Copyright © 2015-2025 Kuali, Inc. - All Rights Reserved */
 import moment from 'moment'
 window.moment = moment
 import Elm from './src/Main.elm'
